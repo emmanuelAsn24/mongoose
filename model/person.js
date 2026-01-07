@@ -1,0 +1,9 @@
+const mongoose = require('mongoose');
+const personSchema = new mongoose.Schema({
+  name: { type: String, required: true },
+  age: { type: Number, required: true },
+  favoriteFood: [String],
+});
+
+const personModel = mongoose.model('Football', personSchema);
+module.exports = personModel;

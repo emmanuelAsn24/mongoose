@@ -1,11 +1,19 @@
 {
+<<<<<<< HEAD
   "name": "restapi",
+=======
+  "name": "mangoose",
+>>>>>>> 7df6bfe28f61ea6feae8f313d59275a46e8a1d86
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
   "scripts": {
+<<<<<<< HEAD
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "nodemon server.js"
+=======
+    "test": "echo \"Error: no test specified\" && exit 1"
+>>>>>>> 7df6bfe28f61ea6feae8f313d59275a46e8a1d86
   },
   "keywords": [],
   "author": "",
@@ -13,8 +21,14 @@
   "type": "commonjs",
   "dependencies": {
     "dotenv": "^17.2.3",
+<<<<<<< HEAD
     "express": "^5.2.1",
     "mongoose": "^9.1.2",
     "nodemon": "^3.1.11"
+=======
+    "mongodb": "^7.0.0",
+    "mongoose": "^9.1.1",
+    "validate": "^5.2.0"
+>>>>>>> 7df6bfe28f61ea6feae8f313d59275a46e8a1d86
   }
 }
